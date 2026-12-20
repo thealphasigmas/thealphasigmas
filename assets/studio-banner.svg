@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 216" width="1000" height="216" role="img" aria-labelledby="title desc">
+<title id="title">THE SIGMAS</title><desc id="desc">Browser games and interactive design. A lime racing line winds across a charcoal field.</desc>
+<defs>
+  <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#46534d"/></pattern>
+  <path id="turn" d="M600 248 C640 214 792 207 775 152 C758 99 655 123 678 67 C699 14 871 34 914 -31"/>
+</defs>
+<rect width="1000" height="216" rx="10" fill="#111916"/>
+<rect x="542" width="458" height="216" fill="url(#grid)"/>
+<g fill="none" stroke="#5c7263" stroke-width="2">
+  <use href="#turn" x="-37"/><use href="#turn" x="-24"/><use href="#turn" x="-12"/>
+  <use href="#turn" x="14"/><use href="#turn" x="27"/><use href="#turn" x="40"/>
+</g>
+<use href="#turn" fill="none" stroke="#c7fa76" stroke-width="5"/>
+<g font-family="Arial, Helvetica, sans-serif"><text x="40" y="53" font-size="17" letter-spacing="3" fill="#c7fa76">INDEPENDENT STUDIO</text>
+<text x="37" y="135" font-size="77" font-weight="700" letter-spacing="-3" fill="#f3f6ee">THE SIGMAS</text>
+<text x="41" y="178" font-size="23" fill="#c0cec4">Browser games &amp; interactive design</text></g>
+</svg>
