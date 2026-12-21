@@ -7,7 +7,7 @@ This repository is the **public GitHub profile and launch index** for THE SIGMAS
 | Destination | What belongs there |
 | --- | --- |
 | [Browser projects](https://github.com/thealphasigmas/gamesbygtaastra6.3) | Extreme Descent, Mumbai Local, Mitti, Beyond Infinity, and a published Atelier demo |
-| [Atelier](https://github.com/thealphasigmas/atelier) | The standalone design-studio repository |
+| [Atelier](https://github.com/thealphasigmas/atelier) | Pali Grove, a fictional dental-studio website and appointment demo; the 3D Atelier demo lives in the browser projects repo |
 | [Kivuli](https://github.com/thealphasigmas/kivuli) | The standalone safari experience |
 
 ## If you're using AI to help maintain this profile
