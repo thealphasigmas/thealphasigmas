@@ -1,6 +1,9 @@
 [![THE SIGMAS — Independent studio for browser games and interactive design](./assets/studio-banner.svg)](https://thealphasigmas.github.io/gamesbygtaastra6.3/)
 
-[**Browse the project directory ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/) &nbsp; · &nbsp; [Featured projects](#featured-projects) &nbsp; · &nbsp; [More to explore](#more-to-explore)
+[**Browse the project directory ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/) &nbsp; · &nbsp; [Featured projects](#featured-projects) &nbsp; · &nbsp; [More to explore](#more-to-explore) &nbsp; · &nbsp; [Source repositories](#source-repositories) &nbsp; · &nbsp; [Project context](./Ai.md)
+
+
+THE SIGMAS makes browser games and interactive design experiences. Start below with something you can drive, customize, or explore.
 
 ## Featured projects
 
@@ -38,7 +41,7 @@ Build a watch around a dial you like. Swap the strap and finish, then rotate it 
 | [**Mumbai Local · City Ride ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/mumbai-local/) | See the suburban line from the driver's cab or ride along as a passenger. |
 | [**Mitti · Village Works ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/mitti/) | Take a backhoe into the village to dig, haul soil, or bring down a building. |
 | [**Beyond Infinity ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/beyond-infinity/) | Pilot a spacecraft, then trade the cockpit for a planetary surface. |
-| [**Kivuli · The Long Walk ↗**](https://thealphasigmas.github.io/kivuli/) | Play *The Long Walk* in your browser. |
+| [**Kivuli · The Long Walk ↗**](https://thealphasigmas.github.io/kivuli/) | Explore a Serengeti-inspired safari experience in your browser. |
 
 <details>
 <summary><strong>Help me pick a first project</strong></summary>
@@ -48,3 +51,22 @@ Build a watch around a dial you like. Swap the strap and finish, then rotate it 
 - **I want to slow down.** Take a passenger ride in [Mumbai Local](https://thealphasigmas.github.io/gamesbygtaastra6.3/mumbai-local/) and watch the stations go by.
 
 </details>
+
+## Source repositories
+
+| Repository | What's inside |
+| --- | --- |
+| [Browser projects](https://github.com/thealphasigmas/gamesbygtaastra6.3) | Source and published builds for the games and the browser project directory |
+| [Atelier](https://github.com/thealphasigmas/atelier) | Standalone design studio and web showcases |
+| [Kivuli](https://github.com/thealphasigmas/kivuli) | Standalone safari experience |
+
+<details>
+<summary><strong>Try a five-minute studio tour</strong></summary>
+
+1. [Extreme Descent](https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/) · Drive a jump, then review the landing in replay.
+2. [Atelier](https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/) · Change one material and rotate the watch to compare how it catches the light.
+3. [Kivuli](https://thealphasigmas.github.io/kivuli/) · Open the safari experience for a change of pace.
+
+</details>
+
+[**About this profile and how to maintain it →**](./Ai.md)
