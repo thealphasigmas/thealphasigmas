@@ -57,7 +57,7 @@ Build a watch around a dial you like. Swap the strap and finish, then rotate it 
 | Repository | What's inside |
 | --- | --- |
 | [Browser projects](https://github.com/thealphasigmas/gamesbygtaastra6.3) | Source and published builds for the games and the browser project directory |
-| [Atelier](https://github.com/thealphasigmas/atelier) | Standalone design studio and web showcases |
+| [Atelier](https://github.com/thealphasigmas/atelier) | Pali Grove, a fictional dental-studio website and appointment demo |
 | [Kivuli](https://github.com/thealphasigmas/kivuli) | Standalone safari experience |
 
 <details>
