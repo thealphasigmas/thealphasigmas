@@ -43,6 +43,8 @@ Build a watch around a dial you like. Swap the strap and finish, then rotate it 
 | [**Beyond Infinity ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/beyond-infinity/) | Pilot a spacecraft, then trade the cockpit for a planetary surface. |
 | [**Kivuli · The Long Walk ↗**](https://thealphasigmas.github.io/kivuli/) | Explore a Serengeti-inspired safari experience in your browser. |
 
+| [**Pali Grove · Appointment demo ↗**](https://thealphasigmas.github.io/atelier/pali-grove/appointments/) | Try a fictional dental studio’s sample appointment flow. It does not book a real visit. |
+
 <details>
 <summary><strong>Help me pick a first project</strong></summary>
 
