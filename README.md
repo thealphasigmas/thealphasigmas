@@ -42,7 +42,6 @@ Build a watch around a dial you like. Swap the strap and finish, then rotate it 
 | [**Mitti · Village Works ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/mitti/) | Take a backhoe into the village to dig, haul soil, or bring down a building. |
 | [**Beyond Infinity ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/beyond-infinity/) | Pilot a spacecraft, then trade the cockpit for a planetary surface. |
 | [**Kivuli · The Long Walk ↗**](https://thealphasigmas.github.io/kivuli/) | Explore a Serengeti-inspired safari experience in your browser. |
-
 | [**Pali Grove · Appointment demo ↗**](https://thealphasigmas.github.io/atelier/pali-grove/appointments/) | Try a fictional dental studio’s sample appointment flow. It does not book a real visit. |
 
 <details>
