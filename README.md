@@ -7,40 +7,18 @@ THE SIGMAS makes browser games and interactive design experiences. Start below w
 
 ## Featured projects
 
+Four screenshots from the live builds. Select any image to open the project.
+
 <table>
 <tr>
-<td width="50%" valign="top">
-
-**DRIVING SIMULATOR**
-
-### [Extreme Descent ↗](https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/)
-
-[![Extreme Descent V6 start screen with a white SUV](readme-media/extreme-descent-v6.webp)](https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/)
-
-Pick a car from the garage, take it onto a stunt track, then watch the landing in replay.
-
-[**Start driving →**](https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/)
-
-</td>
-<td width="50%" valign="top">
-
-**3D DESIGN STUDIO**
-
-### [Atelier ↗](https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/)
-
-[![Atelier watch customizer with material swatches](readme-media/atelier-watch.webp)](https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/)
-
-Build a watch around a dial you like. Swap the strap and finish, then rotate it to see how the materials catch the light.
-
-[**Open the studio →**](https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/)
-
-</td>
+<td width="50%" align="center" valign="top"><a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/"><img src="./readme-media/extreme-descent-v6.webp" alt="White SUV on the Extreme Descent V6 start screen" width="100%"></a><br><strong><a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/">Extreme Descent V6</a></strong></td>
+<td width="50%" align="center" valign="top"><a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/"><img src="./readme-media/atelier-watch.webp" alt="Gold and steel watch in the ATELIER customizer" width="100%"></a><br><strong><a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/">ATELIER 3D</a></strong></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/mumbai-local/"><img src="./readme-media/mumbai-local.webp" alt="AC suburban local at Panvel platform" width="100%"></a><br><strong><a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/mumbai-local/">Mumbai Local · City Ride</a></strong></td>
+<td width="50%" align="center" valign="top"><a href="https://thealphasigmas.github.io/kivuli/"><img src="./readme-media/kivuli.webp" alt="Elephants silhouetted against the Serengeti sunset" width="100%"></a><br><strong><a href="https://thealphasigmas.github.io/kivuli/">Kivuli · The Long Walk</a></strong></td>
 </tr>
 </table>
-
-### [Kivuli · The Long Walk ↗](https://thealphasigmas.github.io/kivuli/)
-
-[![Kivuli opening chapter in the Serengeti](readme-media/kivuli.webp)](https://thealphasigmas.github.io/kivuli/)
 
 ## More to explore
 
