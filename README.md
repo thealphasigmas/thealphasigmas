@@ -15,6 +15,8 @@ THE SIGMAS makes browser games and interactive design experiences. Start below w
 
 ### [Extreme Descent ↗](https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/)
 
+[![Extreme Descent V6 start screen with a white SUV](readme-media/extreme-descent-v6.webp)](https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/)
+
 Pick a car from the garage, take it onto a stunt track, then watch the landing in replay.
 
 [**Start driving →**](https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/)
@@ -26,6 +28,8 @@ Pick a car from the garage, take it onto a stunt track, then watch the landing i
 
 ### [Atelier ↗](https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/)
 
+[![Atelier watch customizer with material swatches](readme-media/atelier-watch.webp)](https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/)
+
 Build a watch around a dial you like. Swap the strap and finish, then rotate it to see how the materials catch the light.
 
 [**Open the studio →**](https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/)
@@ -33,6 +37,10 @@ Build a watch around a dial you like. Swap the strap and finish, then rotate it 
 </td>
 </tr>
 </table>
+
+### [Kivuli · The Long Walk ↗](https://thealphasigmas.github.io/kivuli/)
+
+[![Kivuli opening chapter in the Serengeti](readme-media/kivuli.webp)](https://thealphasigmas.github.io/kivuli/)
 
 ## More to explore
 
