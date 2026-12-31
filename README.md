@@ -31,8 +31,8 @@ An oceanfront retreat inspired by Uluwatu, Bali. Walk through six spaces, watch 
 <a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/atelier/"><img src="./assets/buttons/launch-demo.svg" alt="Launch live demo" width="172" height="40"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/"><img src="./readme-media/extreme-descent-v6.webp" alt="White SUV against the mountainous Extreme Descent landscape" width="100%"></a>
-<h3><a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/">Extreme Descent V6</a></h3>
+<a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/"><img src="https://raw.githubusercontent.com/thealphasigmas/gamesbygtaastra6.3/main/readme-media/extreme-descent-v8.jpg" alt="Rolls-Royce Cullinan on Malshej Ghat in the rain" width="100%"></a>
+<h3><a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/">Extreme Descent V8</a></h3>
 <p>Drive demanding terrain, make jumps and review your runs through cinematic replays.</p>
 <a href="https://thealphasigmas.github.io/gamesbygtaastra6.3/extreme-descent/"><img src="./assets/buttons/launch-demo.svg" alt="Launch live demo" width="172" height="40"></a>
 </td>
