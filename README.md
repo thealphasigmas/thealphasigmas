@@ -7,7 +7,17 @@ THE SIGMAS makes browser games and interactive design experiences. Start below w
 
 ## Featured projects
 
-Four screenshots from the live builds. Select any image to open the project.
+Explore our interactive experiences. Select any preview to open the project.
+
+<a href="https://thealphasigmas.github.io/3dvilla/"><img src="https://raw.githubusercontent.com/thealphasigmas/3dvilla/main/dist/0.webp" alt="Villa Sora architectural concept — tropical luxury villa overlooking an infinity pool at sunset" width="100%"></a>
+
+### [Villa Sora · Luxury 3D Villa ↗](https://thealphasigmas.github.io/3dvilla/)
+
+Explore a Bali-inspired oceanfront villa with animated water, four time-of-day lighting presets and a guided walk through six spaces. Wander freely on desktop or mobile.
+
+[**Launch the live walkthrough**](https://thealphasigmas.github.io/3dvilla/) &nbsp; · &nbsp; [View source and Blender assets](https://github.com/thealphasigmas/3dvilla)
+
+---
 
 <table>
 <tr>
@@ -24,6 +34,7 @@ Four screenshots from the live builds. Select any image to open the project.
 
 | Launch a project | Inside |
 | --- | --- |
+| [**Villa Sora · 3D Walkthrough ↗**](https://thealphasigmas.github.io/3dvilla/) | Explore a luxury villa by day, afternoon, sunset or night. |
 | [**Mumbai Local · City Ride ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/mumbai-local/) | See the suburban line from the driver's cab or ride along as a passenger. |
 | [**Mitti · Village Works ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/mitti/) | Take a backhoe into the village to dig, haul soil, or bring down a building. |
 | [**Beyond Infinity ↗**](https://thealphasigmas.github.io/gamesbygtaastra6.3/beyond-infinity/) | Pilot a spacecraft, then trade the cockpit for a planetary surface. |
@@ -46,6 +57,7 @@ Four screenshots from the live builds. Select any image to open the project.
 | [Browser projects](https://github.com/thealphasigmas/gamesbygtaastra6.3) | Source and published builds for the games and the browser project directory |
 | [Atelier](https://github.com/thealphasigmas/atelier) | Pali Grove, a fictional dental-studio website and appointment demo |
 | [Kivuli](https://github.com/thealphasigmas/kivuli) | Standalone safari experience |
+| [Villa Sora](https://github.com/thealphasigmas/3dvilla) | Interactive 3D villa, Three.js source, Blender scenes and static build |
 
 <details>
 <summary><strong>Try a five-minute studio tour</strong></summary>
